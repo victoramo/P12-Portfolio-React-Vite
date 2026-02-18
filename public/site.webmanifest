@@ -1,0 +1,32 @@
+{
+  "name": "BOUKERSI.A | Test Logiciel & Automatisation",
+  "short_name": "BOUKERSI.A",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#F28C26",
+  "description": "Portfolio de BOUKERSI.A — Testeur Fonctionnel certifié ISTQB spécialisé en assurance qualité, stratégie de test, analyse d’exigences et automatisation progressive.",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

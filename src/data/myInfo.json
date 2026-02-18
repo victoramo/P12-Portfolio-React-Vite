@@ -1,0 +1,129 @@
+{
+  "id": "aomar-qa-portfolio",
+  "subtitle": "Consultant QA / Test (orientation automatisation) — j’accompagne les équipes produit et SI pour sécuriser la qualité de bout en bout : revue d’exigences, conception & exécution des scénarios, non-régression, gestion des anomalies et préparation Go/No-Go. Expérience forte sur programmes de transformation (Microsoft Dynamics 365), web et mobile.",
+  "badge": "Consultant QA / Test • Automation",
+  "gradient": "from-cyan-400 via-blue-500 to-indigo-500",
+  "buttonColor": "from-blue-500 to-cyan-500",
+  "image": "/Profil/portfolio2.png",
+  "experience": [
+    {
+      "title": "Consultant QA / Test — Programme D365 (HERMES)",
+      "location": "Hobart France • ERP/CRM/Field Service",
+      "duration": "2024 — 2026",
+      "description": [
+        "Pilotage et exécution de campagnes de tests : fonctionnel, intégration, E2E et non-régression.",
+        "Construction du référentiel de tests, traçabilité Exigences ↔ Tests ↔ Anomalies (Squash TM / Azure DevOps).",
+        "Tests d’interfaces Finance (Concur/ADP) via Azure Data Factory, flux logistiques via fichiers/SFTP, imports/validations.",
+        "Qualification et suivi des anomalies (preuves, criticité/priorité, retest, validation correctifs) et contribution aux décisions Go/No-Go."
+      ],
+      "icon": "🧪"
+    },
+    {
+      "title": "QA Web — Recette Site & Outil de Recommandation",
+      "location": "Hobart Concept • WordPress / Outil BE",
+      "duration": "2024 — 2025",
+      "description": [
+        "Recette IHM/UX : navigation, pagination, compatibilité navigateurs, accessibilité de base.",
+        "Détection d’anomalies front (bugs JS, erreurs d’affichage, médias non chargés, liens & contenus).",
+        "Validation fonctionnelle de l’outil de recommandation : cohérence des champs, règles de calcul, résultats, dimensions et fiches techniques.",
+        "Formalisation des anomalies et des retours de recette pour stabiliser les releases."
+      ],
+      "icon": "🖥️"
+    },
+    {
+      "title": "QA Analyst — Application Mobile & Parcours Hôtel",
+      "location": "Disneyland Paris (DGE) • Mobile",
+      "duration": "06/2023 — 12/2023",
+      "description": [
+        "Tests E2E et non-régression sur parcours critiques (réservation, check-in, expérience hôtel).",
+        "Tests API avec Postman et validation des contrats (Swagger/OpenAPI) sur micro-services REST.",
+        "Gestion des anomalies et reporting (qTest / QC ALM / Jira) dans un contexte Agile/SAFe.",
+        "Tests multi-plateformes (iOS/Android/Windows) et gestion des jeux de données."
+      ],
+      "icon": "📱"
+    }
+  ],
+  "education": [
+    {
+      "location": "OpenClassrooms",
+      "duration": "2024 — 2026",
+      "title": "Testeur Logiciel (RNCP Niveau 5) • montée en compétence automatisation",
+      "icon": "🎓"
+    },
+    {
+      "location": "CEFISI",
+      "duration": "2022 — 2023",
+      "title": "AMOA Systèmes d’Information (RNCP Niveau 7)",
+      "icon": "🏫"
+    },
+    {
+      "location": "ISTQB",
+      "duration": "Certification",
+      "title": "ISTQB CTFL • Test fonctionnel & bonnes pratiques",
+      "icon": "✅"
+    },
+    {
+      "location": "Formation Réseaux",
+      "duration": "2020",
+      "title": "Bases systèmes & réseaux",
+      "icon": "🌐"
+    },
+    {
+      "location": "Université",
+      "duration": "2014 — 2015",
+      "title": "Master Chimie (environnement)",
+      "icon": "🧬"
+    }
+  ],
+  "techIcons": [
+    {
+      "name": "Azure DevOps",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg",
+      "size": "large",
+      "angle": 0,
+      "tooltipColor": "#0078D7"
+    },
+    {
+      "name": "Jira",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg",
+      "size": "large",
+      "angle": 60,
+      "tooltipColor": "#0052CC"
+    },
+    {
+      "name": "Postman",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg",
+      "size": "large",
+      "angle": 120,
+      "tooltipColor": "#FF6C37"
+    },
+    {
+      "name": "Swagger",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg",
+      "size": "small",
+      "angle": 180,
+      "tooltipColor": "#85EA2D"
+    },
+    {
+      "name": "MySQL / SQL",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+      "size": "small",
+      "angle": 216,
+      "tooltipColor": "#4479A1"
+    },
+    {
+      "name": "Cypress",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypressio/cypressio-original.svg",
+      "size": "large",
+      "angle": 252,
+      "tooltipColor": "#17202C"
+    },
+    {
+      "name": "BrowserStack",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg",
+      "size": "small",
+      "angle": 324,
+      "tooltipColor": "#4285F4"
+    }
+  ]
+}

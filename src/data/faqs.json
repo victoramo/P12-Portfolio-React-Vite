@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Quel est ton périmètre en tant que Consultant QA ?",
+    "answer": "Je couvre la qualité end-to-end : revue d’exigences, conception des scénarios, exécution (fonctionnel/intégration/E2E), non-régression, gestion des anomalies, reporting et contribution aux décisions Go/No-Go."
+  },
+  {
+    "question": "Comment construis-tu une stratégie de test efficace ?",
+    "answer": "Je pars des objectifs métier et des risques : je définis le périmètre, les critères d’entrée/sortie, la couverture attendue, puis j’organise les tests par niveaux (smoke, intégration, E2E, TNR) en priorisant les parcours critiques et les interfaces."
+  },
+  {
+    "question": "Quels outils utilises-tu au quotidien ?",
+    "answer": "Test management et suivi : Squash TM, Azure DevOps, Jira (selon contexte). Pour les API : Postman + Swagger/OpenAPI. Pour la donnée : SQL. Pour la compatibilité : BrowserStack. Et je monte en compétence sur Cypress/Playwright/Selenium IDE."
+  },
+  {
+    "question": "As-tu de l’expérience sur des interfaces et flux de données ?",
+    "answer": "Oui. Sur un programme Microsoft Dynamics 365, j’ai testé des interfaces Finance (ex : Concur/ADP via Azure Data Factory) et des flux logistiques basés sur fichiers/SFTP, avec validation des imports, contrôles fonctionnels et gestion des rejets/anomalies."
+  },
+  {
+    "question": "Comment qualifies-tu une anomalie (criticité / priorité) ?",
+    "answer": "Je distingue l’impact métier (criticité) et l’urgence de correction (priorité). Je fournis des preuves (steps, données, captures/logs), j’identifie le périmètre touché (E2E / interface / régression) et je propose un niveau de sévérité aligné sur les critères d’acceptation."
+  },
+  {
+    "question": "Quelle est ton approche pour les tests API ?",
+    "answer": "Je valide les contrats et le comportement : statut/erreurs, schémas (Swagger), règles métier, données (ex : champs obligatoires), cas limites et sécurité basique. J’utilise Postman pour industrialiser des collections et rejouer la non-régression."
+  },
+  {
+    "question": "Fais-tu de l’automatisation ?",
+    "answer": "Je suis orienté automatisation : je monte en compétence sur Cypress/Playwright/Selenium IDE pour fiabiliser la non-régression et accélérer les checks (smoke, parcours critiques, API). Je privilégie une approche progressive : d’abord stabiliser les tests manuels et la donnée, puis automatiser ce qui est rentable."
+  },
+  {
+    "question": "Sur quels types de produits as-tu travaillé ?",
+    "answer": "ERP/CRM (Microsoft Dynamics 365), web (site + outil de recommandation), mobile (application et parcours hôtel). Je m’adapte aux contraintes : multi-équipes, environnements, données sensibles, interfaces et planning de releases."
+  },
+  {
+    "question": "Que cherches-tu à améliorer en ce moment ?",
+    "answer": "Approfondir l’automatisation (stratégie, maintenance, fiabilité), renforcer les bonnes pratiques de conception des tests (modélisation, data), et exploiter l’IA de façon pragmatique pour gagner du temps sans perdre en qualité."
+  }
+]
