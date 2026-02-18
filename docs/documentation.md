@@ -1,71 +1,98 @@
-PROFILE:- 
+# PROFILE
 
-My Name is "Guhan Dakshinamoorthy" 
-Software Developer & Designer 
+**Name:** Aomar BOUKERSI  
+**Role:** Consultant QA / Test (orientation automatisation)  
+**Location:** Île-de-France — 95870 Bezons
 
-ABOUT ME:- 
-I’m Guhan Dakshinamoorthy, a passionate Software Developer and Designer with strong skills in Full Stack Development using Python and UI/UX Design. I enjoy creating clean, efficient, and user-friendly digital experiences by combining technical development with thoughtful design principles. Along with my technology background, I am also CPC-certified in Medical Coding, which gives me a unique understanding of the healthcare industry and its workflows. This blend of skills helps me approach problems from both technical and domain-based perspectives. I am continuously learning, exploring new tools, and improving my abilities to build better products. My goal is to contribute to impactful projects where technology, design, and healthcare come together to solve real-world challenges and create meaningful change.
+---
 
-SKILLS:- 
-Programming 
-Creativity & Designing 
-Medical coding 
-Digital marketing 
-Teamwork 
-Communication 
-Problem Solving 
+## ABOUT ME
 
-EDUCATION:- 
-Kings College of Engineering, Punalkulam-613303. 
-B.E - CSE | CGPA - 7.6 (2022-2024).
+I’m **Aomar Boukersi**, a QA / Test Consultant focused on **end-to-end quality** and **test automation**.  
+I help teams secure software releases by combining **functional testing**, **API testing**, **data validation**, **non-regression strategies**, and clear **defect management**.
 
-Brindavan matric higher secondary school, Pattukkottai-614615. 
-HSC - 53% | (2019 -2020).
+My approach is structured and pragmatic: I review requirements, design solid test scenarios, execute campaigns efficiently, and support **Go/No-Go** decisions with reliable quality indicators. I also continuously build automation skills (Playwright/Cypress) to strengthen coverage and speed.
 
-Vidya vikas matric higher secondary school, Pudhukkottai - 613301.
-SSLC - 78% | (2017-2018).
+---
 
+## KEY SKILLS
 
-COURSES:- 
-Certified Medical Coding (CPC) Course at Global Medical Coding Academy in Thanjavur. (2026)
+### QA / Testing
 
-Certified UI/UX Design course at CADD Centre in Thanjavur.  (2026)
+- Test strategy & test planning (ISTQB mindset)
+- Requirements review & risk-based testing
+- Test design (E2E, functional, regression, exploratory)
+- Defect lifecycle management (triage, reporting, follow-up)
+- Go/No-Go readiness & reporting
 
-Certified Full stack development in Python course at Jadayu Software Technology in Thanjavur. (2024)
+### API / Data
 
-CONTACT:- 
-Mobile - +917010797593
-Email - guhanvikas@gmail.com 
+- API testing (Postman / Swagger)
+- Data validation (SQL / exports / file-based flows)
+- ETL / pipeline test support (e.g., ADF-style integrations)
 
-Facebook 
-https://www.facebook.com/share/1Jcg66ohhU/
+### Tools
 
-Instagram 
-https://www.instagram.com/guhanofficial?igsh=dDd5Znc0c3pxZ3k5
+- Test Management: Squash TM, qTest / ALM (depending on project)
+- Tracking: Jira, Azure DevOps
+- Automation (learning & practice): Playwright, Cypress
+- Cross-browser: BrowserStack
 
-X 
-https://x.com/guhanofficial?t=LHt21_DgyUxIT5gzloHGiA&s=09
+---
 
-LinkedIn 
-https://www.linkedin.com/in/guhan-dakshinamoorthy-0848b0309?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+## CERTIFICATIONS
 
-GitHub 
-https://github.com/guhan24022003
+- **ISTQB CTFL** (Certified Tester Foundation Level)
 
+---
 
--------------------------------------------
+## EDUCATION
 
-Projects:-
+- **OpenClassrooms — Testeur Logiciel (RNCP 5)** (2024–2026)
+- **CEFISI — AMOA SI (RNCP 7)** (2022–2023)
+- **Master Chimie Environnementale** (2014–2015)
 
-1.Online Quiz Application 
-Technologies used with HTML,CSS & JS.
+---
 
-2.Smart Traffic Management System (IoT)
-Technologies used with IoT, Python and Sensors 
+## CONTACT
 
-3.Fitness Mobile application UI/UX Design.
-Tools:- Figma / Adobe XD
+- **Email:** boukersi.ramo@gmail.com
+- **WhatsApp:** +213550669937
+- **LinkedIn:** https://www.linkedin.com/in/ramo-b-8321a1284/
+- **GitHub:** https://github.com/victoramo
 
+> Note: phone number is intentionally not displayed.
 
-Professional Summery -
-I am a passionate Software Developer and Designer, skilled in Full Stack Development with Python and UI/UX Design. I build responsive, scalable, and user-friendly web applications that combine technical performance with visually engaging interfaces. In addition to development and design, I bring expertise in digital marketing, cybersecurity, and healthcare, including medical coding standards such as CPT, ICD-10-CM, and HCPCS. My multidisciplinary background allows me to approach projects strategically, solving complex problems while delivering innovative, high-impact solutions. I thrive in collaborative environments, continuously learning, and creating applications that provide measurable value to users and organizations.
+---
+
+## PROJECTS (EXAMPLES)
+
+### 1) ERP / CRM Transformation (Dynamics 365)
+
+**Role:** QA / Test
+
+- Requirements review, scenario design, test execution
+- Non-regression campaigns, defects reporting & follow-up
+- Interfaces validation (API / data flows / file-based imports)
+- Go/No-Go support
+
+### 2) Web QA — WordPress + Recommendation Tool
+
+**Role:** QA Tester
+
+- UI/UX issues detection, pagination & front issues
+- JS errors, content quality checks, functional validations
+- Calculation validation for recommendation outputs
+
+### 3) Mobile QA (Hotel journey / app)
+
+**Role:** QA
+
+- Functional testing, bug tracking, API checks
+- Agile environment and collaboration with dev/PO teams
+
+---
+
+## PROFESSIONAL SUMMARY
+
+QA / Test Consultant with **ISTQB CTFL**, specialized in **end-to-end quality** and progressing toward **automation**. Strong experience in **requirements review**, **test design/execution**, **regression strategy**, **API & data validation**, and **defect management**, supporting reliable **Go/No-Go** decisions. Comfortable in Agile teams and multi-system contexts (ERP/CRM, web, mobile).
